@@ -16,6 +16,9 @@ Upgrade guide: /Users/gyyoung/.blood/toolchains/v0.0.30/share/migrations/UPGRADE
 API diff: /Users/gygyyoung/.blood/toolchains/v0.0.30/share/migrations/api-diff.txt
 Upgrading a project? Run 'BLOOD_TOOLCHAIN=local blood rewrite --to 0.0.30' (see 'BLOOD_TOOLCHAIN=local blood guide upgrading').
 Agent skill: /Users/gygyoung/.blood/toolchains/v0.0.30/share/skill/SKILL.md
+
+Add Blood to your PATH:
+  export PATH="/Users/gyyoung/.blood/bin:$PATH"
 ```
 
 # 해외유튜브 영상
